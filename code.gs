@@ -408,7 +408,7 @@ function updateExternalCheckboxOutlines(ss, check) {
   }
 }
 
-/**
+/*
  * When a user edits row(s) in LLC Client List, finds the matching "#" row(s) in
  * LLC Client Data and re-evaluates them immediately.
  */
@@ -451,7 +451,7 @@ function syncExternalEditToDataSheet(ss, sheetConfig, check, firstRefRow, numRef
   });
 }
 
-/**
+/*
  * Evaluates a range of rows for a given sheet configuration and applies
  * Green override (preserving F:P signals and missing-cell Red/Orange flags),
  * Red experimental alert, standard Flag Groups, external checkbox checks,
@@ -652,7 +652,7 @@ function processRowRange(sheet, sheetConfig, startRow, numRows) {
   range.setBackgrounds(backgrounds);
 }
 
-/**
+/*
  * Normalizes an evaluated "#" ID value (including formula results) so numbers and
  * strings (e.g., 50 vs "50") always match, while ignoring empty values, 0 from
  * blank-cell references, and spreadsheet formula errors.
@@ -667,7 +667,7 @@ function normalizeId(value) {
   return str;
 }
 
-/**
+/*
  * Expands a list of column letters and ranges (e.g., ['CW:CY', 'DA:DF']) into 1-based column indices.
  */
 function expandColumnList(colList) {
@@ -687,7 +687,7 @@ function expandColumnList(colList) {
   return indices;
 }
 
-/**
+/*
  * Checks whether a cell is blank, whitespace-only, or an unchecked checkbox.
  */
 function isCellEmpty(value) {
@@ -697,7 +697,7 @@ function isCellEmpty(value) {
   return value === null || value === undefined || String(value).trim() === '';
 }
 
-/**
+/*
  * Converts a column letter (e.g., 'D', 'CW', 'DP') to its 1-based column number.
  */
 function columnLetterToIndex(letter) {

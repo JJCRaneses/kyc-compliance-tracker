@@ -3,7 +3,9 @@
 **KYC Compliance & Assignment Tracker**  
 > **Author:** John Rañeses  
 > **Platform:** Google Sheets / Google Apps Script
-> _(Made using Gemini)_  
+> _(Made using Gemini)_
+
+[Sample](https://docs.google.com/spreadsheets/d/12HjgANYaklB2a91AI2GMXHMLcN7KKY7-LGXUONnQZHg/edit?usp=sharing "KYC Compliance Tracker")
 
 ## Overview
 This Google Apps Script automates row-level KYC compliance highlighting, cross-sheet status syncing, and live pending-task counters across multiple tracking tabs.

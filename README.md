@@ -13,7 +13,7 @@ This Google Apps Script automates row-level KYC compliance highlighting, cross-s
 ### Key Capabilities
 * **Automated Highlighting:** Evaluates missing or invalid KYC fields across `FZCO Client Data` and `LLC Client Data`.
 * **Live Counters:** Outputs real-time pending task counts to the `Info` tab (`E1` for FZCO, `I1` for LLC).
-* **Cross-Sheet Sync:** Links `LLC Client List` (TL checkbox in **Col I**) directly to `LLC Client Data` (Company flag in **Col G**).
+* **Cross-Sheet Sync:** Links `LLC Client List` (TL checkbox in **Col I**) to `LLC Client Data` (Company flag in **Col G**).
 
 ---
 

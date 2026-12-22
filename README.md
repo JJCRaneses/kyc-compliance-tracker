@@ -2,7 +2,7 @@
 
 **KYC Compliance & Assignment Tracker**  
 > **Author:** John Rañeses  
-> **Platform:** Google Sheets / Google Apps Script
+> **Tools:** Google Sheets / Apps Script
 > _(Made using Gemini)_
 
 [Sample](https://docs.google.com/spreadsheets/d/12HjgANYaklB2a91AI2GMXHMLcN7KKY7-LGXUONnQZHg/edit?usp=sharing "KYC Compliance Tracker")
